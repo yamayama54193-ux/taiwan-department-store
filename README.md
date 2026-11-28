@@ -41,6 +41,15 @@ GitHub Pages 靜態網站
 - 不需要後端或資料庫，改試算表就等於改網站（Google 發布的 CSV 約有幾分鐘快取）。
 - 投稿者的信箱等個資只留在不公開的試算表，不會出現在網站上。
 
+
+## 資料來源
+
+網站的內容都來自這兩份公開的 Google 試算表，可以直接下載成 CSV：
+
+- [品牌清單（CSV）](https://docs.google.com/spreadsheets/d/e/2PACX-1vR6yYV-n8aCfOBJw2la7ngJwL_svlHFnMZmHLftak0-l8QdTyobfU6FYBwpCX6Ew7M2A43WgKpB5BUp/pub?gid=982976616&single=true&output=csv)
+- [隔壁的店（CSV）](https://docs.google.com/spreadsheets/d/e/2PACX-1vR6yYV-n8aCfOBJw2la7ngJwL_svlHFnMZmHLftak0-l8QdTyobfU6FYBwpCX6Ew7M2A43WgKpB5BUp/pub?gid=387901572&single=true&output=csv)
+
+
 ## 檔案
 
 | 檔案 | 內容 |
