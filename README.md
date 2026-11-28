@@ -60,5 +60,5 @@ GitHub Pages 靜態網站
 
 ## 推薦品牌與聯絡
 
-- 推薦品牌：網站電梯面板裡的「推薦品牌」
+- 推薦品牌：網站電梯面板裡的「推薦品牌」[百貨推薦表單]（https://docs.google.com/forms/d/e/1FAIpQLSfd5Bj08hKbVndYMaDfzhNSwf2gZDTI3BsjFsf3cg1k1TtX2g/viewform）
 - 有任何想法想一起討論，都歡迎到 [Threads](https://www.threads.com/@chillchillchilltrash) 私訊聯繫。
