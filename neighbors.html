@@ -99,7 +99,7 @@
     const el = document.getElementById('shops');
     const shops = rows.map((r) => ({
       name: pick(r, ['店名', '名稱', '品牌名稱']),
-      tag: pick(r, ['標籤', '地點', '類型']),
+      tag: pick(r, ['標籤', '地點', '類型', '分類', '類別', '地區', 'tag']) || Object.entries(r).filter(([k]) => !/店名|名稱|介紹|說明|連結|網址|官網/.test(k)).map(([, v]) => v).find((v) => v && !/^https?:/i.test(v)) || '',
       desc: pick(r, ['介紹', '簡短介紹', '說明']),
       url: pick(r, ['連結', '官網連結', '網址'])
     })).filter((s) => s.name);
