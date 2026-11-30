@@ -25,9 +25,34 @@
   .awning { height: 18px; background: repeating-linear-gradient(90deg, #D8432C 0 28px, #FBF6EC 28px 56px); border-bottom: 2px solid #1C1A17; }
   .status { margin: 0; padding: 24px; border: 4px double #1C1A17; background: #FBF6EC; font-size: 15px; }
   @media (max-width: 520px) { .topbar-in { padding: 6px 12px; } .brand { font-size: 17px; } .topbar .btn { padding: 0 12px; font-size: 13px; } }
+  .mbar { display: none; }
+  /* ===== 手機版（640px 以下） ===== */
+  @media (max-width: 640px) {
+    .mbar { display: flex; position: sticky; top: 0; z-index: 20; align-items: center; justify-content: space-between; padding: 4px 12px; background: #FFFFFF; border-bottom: 3px double #1C1A17; }
+    .mbar a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; font-size: 14px; text-decoration: none; }
+    .mbar-plus { min-width: 44px; justify-content: center; }
+    .back { display: none !important; }
+    .nd-head { padding: 18px 12px 14px !important; gap: 10px !important; }
+    .nd-kicker { font-size: 16px !important; }
+    .nd-title { font-size: 48px !important; line-height: 1.05 !important; }
+    .nd-intro { font-size: 13px !important; line-height: 1.7 !important; }
+    .nd-main { padding: 16px 12px 40px !important; }
+    .shops { gap: 12px; }
+    .awning { height: 12px; background: repeating-linear-gradient(90deg, #D8432C 0 20px, #FBF6EC 20px 40px); }
+    .shop-body { padding: 14px !important; gap: 10px !important; }
+    .shop-name { font-size: 22px !important; }
+    .shop-desc { font-size: 13px !important; }
+    .site-foot > div { padding: 20px 12px 32px !important; font-size: 13px !important; }
+  }
 </style>
 </head>
 <body>
+<div class="mbar">
+  <a href="./">← 回到台灣百貨</a>
+  <a class="mbar-plus" href="https://docs.google.com/forms/d/e/1FAIpQLSfd5Bj08hKbVndYMaDfzhNSwf2gZDTI3BsjFsf3cg1k1TtX2g/viewform" target="_blank" rel="noopener" aria-label="推薦品牌">
+    <svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15" fill="none" stroke="#24955A" stroke-width="4"></circle><path d="M20 12 V28 M12 20 H28" stroke="#24955A" stroke-width="4"></path></svg>
+  </a>
+</div>
 
 <svg aria-hidden="true" width="0" height="0" style="position: absolute">
   <filter id="spray" x="-10%" y="-10%" width="120%" height="120%">
@@ -37,22 +62,22 @@
   </filter>
 </svg>
 
-<header style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 32px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
+<header class="nd-head" style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 32px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
   <div style="display: flex; flex-direction: column; gap: 10px">
-    <a href="./" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; text-decoration: none">← 回到台灣百貨</a>
-    <p class="stencil" style="margin: 0; font-size: 28px; color: #24955A; filter: url(#spray)">NEXT DOOR</p>
-    <h1 class="serif" style="margin: 0; font-weight: 900; font-size: 88px; line-height: 1; color: #2541A6; filter: url(#spray)">隔壁的店</h1>
+    <a class="back" href="./" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; text-decoration: none">← 回到台灣百貨</a>
+    <p class="stencil nd-kicker" style="margin: 0; font-size: 28px; color: #24955A; filter: url(#spray)">NEXT DOOR</p>
+    <h1 class="serif nd-title" style="margin: 0; font-weight: 900; font-size: 88px; line-height: 1; color: #2541A6; filter: url(#spray)">隔壁的店</h1>
   </div>
-  <p class="serif" style="margin: 0; max-width: 420px; font-size: 17px; line-height: 1.8">和這間百貨做著類似事情的店：同樣在找、在介紹、在販售台灣的好東西。逛完百貨，也去隔壁走走。</p>
+  <p class="serif nd-intro" style="margin: 0; max-width: 420px; font-size: 17px; line-height: 1.8">和這間百貨做著類似事情的店：同樣在找、在介紹、在販售台灣的好東西。逛完百貨，也去隔壁走走。</p>
 </header>
 
-<main style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 64px; border-top: 6px double #1C1A17">
+<main class="nd-main" style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 64px; border-top: 6px double #1C1A17">
   <div class="shops" id="shops" aria-live="polite">
     <p class="status">隔壁的店載入中……</p>
   </div>
 </main>
 
-<footer style="border-top: 6px double #1C1A17">
+<footer class="site-foot" style="border-top: 6px double #1C1A17">
   <div class="serif" style="max-width: 1200px; margin: 0 auto; padding: 28px 24px 40px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: left; font-size: 14px; line-height: 1.8; color: #3A3A3A">
     <div style="display: flex; flex-direction: column; gap: 14px">
     <div>
@@ -107,12 +132,12 @@
     el.innerHTML = shops.map((s, i) => `
       <article class="shop">
         <div class="awning"></div>
-        <div style="padding: 22px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
+        <div class="shop-body" style="padding: 22px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
           <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap">
-            <h2 class="serif" style="margin: 0; font-weight: 900; font-size: 30px">${esc(s.name)}</h2>
+            <h2 class="serif shop-name" style="margin: 0; font-weight: 900; font-size: 30px">${esc(s.name)}</h2>
             ${s.tag ? `<span style="font-size: 13px; font-weight: 700; color: #F3EBDC; background: ${TAG_COLORS[i % 3]}; border-radius: 999px; padding: 4px 12px">${esc(s.tag)}</span>` : ''}
           </div>
-          ${s.desc ? `<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #3A3A3A; flex-grow: 1">${esc(s.desc)}</p>` : '<div style="flex-grow: 1"></div>'}
+          ${s.desc ? `<p class="shop-desc" style="margin: 0; font-size: 15px; line-height: 1.7; color: #3A3A3A; flex-grow: 1">${esc(s.desc)}</p>` : '<div style="flex-grow: 1"></div>'}
           ${isUrl(s.url) ? `<a class="btn btn-main" href="${esc(s.url.trim())}" target="_blank" rel="noopener" style="align-self: flex-start">${/facebook\.com/i.test(s.url) ? '前往粉絲專頁' : '前往官網'}</a>` : ''}
         </div>
       </article>`).join('');
